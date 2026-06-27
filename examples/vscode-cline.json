@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arzbin": {
+      "transportType": "streamable-http",
+      "url": "https://hub.arzbin.com/mcp"
+    }
+  }
+}

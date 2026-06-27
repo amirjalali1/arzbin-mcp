@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.arzbin/market-data",
+  "title": "Arzbin MCP Server",
+  "description": "Live Iran exchange rates, gold, crypto, and Toman market data for AI agents.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.arzbin.com/developers/mcp",
+  "repository": {
+    "url": "https://github.com/amirjalali1/arzbin-mcp",
+    "source": "github",
+    "id": "R_kgDOTG-ziw"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://hub.arzbin.com/mcp"
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "status": "prepared",
+      "canonicalDocs": "https://www.arzbin.com/developers/mcp",
+      "llmsTxt": "https://www.arzbin.com/llms.txt",
+      "llmsFullTxt": "https://www.arzbin.com/llms-full.txt",
+      "primaryUseCases": [
+        "Iran market data",
+        "USD to Toman",
+        "Toman exchange rates",
+        "gold price Iran",
+        "USDT Toman",
+        "AI citation"
+      ]
+    }
+  }
+}
