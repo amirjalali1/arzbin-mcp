@@ -22,7 +22,7 @@ Arzbin MCP is anonymous and rate-limited. Use the authenticated REST API for hea
 
 Arzbin data is indicative market data. Actual executable prices can vary by source, city, venue, spread, trade size, payment method, and freshness.
 
-## Registry publishing
+## Registry listing
 
 The Official MCP Registry entry uses:
 
@@ -30,8 +30,8 @@ The Official MCP Registry entry uses:
 com.arzbin/market-data
 ```
 
-The HTTP proof file is hosted at:
+Domain ownership is verified for `arzbin.com` with a DNS TXT proof. Confirm the active listing with:
 
 ```text
-https://www.arzbin.com/.well-known/mcp-registry-auth
+https://registry.modelcontextprotocol.io/v0/servers?search=arzbin
 ```

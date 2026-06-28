@@ -93,19 +93,22 @@ See [docs/rate-limits.md](docs/rate-limits.md).
 
 ## Registry publishing
 
-This repo includes `server.json` for the Official MCP Registry.
-
-HTTP domain verification is hosted by Arzbin at:
+Arzbin MCP is published in the Official MCP Registry:
 
 ```text
-https://www.arzbin.com/.well-known/mcp-registry-auth
+com.arzbin/market-data
 ```
 
-After deployment:
+This repo includes the published `server.json` metadata. Domain ownership is verified for `arzbin.com` with a DNS TXT proof:
 
-```bash
-mcp-publisher login http --domain arzbin.com --private-key "$MCP_PRIVATE_KEY"
-mcp-publisher publish
+```text
+v=MCPv1; k=ed25519; p=cHL70ErJdckiIeAHOWADhHD3gmVahD7e6RLh0sezMwo=
+```
+
+Registry API verification:
+
+```text
+https://registry.modelcontextprotocol.io/v0/servers?search=arzbin
 ```
 
 The private registry key is not stored in this repository.
